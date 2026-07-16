@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment Evaluation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Assignment Evaluation System</h1>
+    </header>
+
+    <div class="container">
+
+        <!-- Login Section -->
+        <div class="card">
+            <h2>Login</h2>
+            <input type="text" placeholder="Username">
+            <input type="password" placeholder="Password">
+            <button>Login</button>
+        </div>
+
+        <!-- Upload Assignment -->
+        <div class="card">
+            <h2>Upload Assignment</h2>
+            <input type="text" id="title" placeholder="Assignment Title">
+            <input type="file" id="file">
+            <button onclick="addAssignment()">Upload</button>
+        </div>
+
+        <!-- Assignment List -->
+        <div class="card">
+            <h2>Submitted Assignments</h2>
+            <table id="assignmentTable">
+                <tr>
+                    <th>Title</th>
+                    <th>Status</th>
+                </tr>
+            </table>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
